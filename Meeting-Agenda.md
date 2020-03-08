@@ -5,15 +5,15 @@ End Time: [exact!]
 
 Decisions
 =========
-* Information Updates/Work Outline
+Information Updates/Work Outline
 
-  Studying Different Components- 1 week
-  Purchasing Required Component – 1 week
-  Testing the Components – 1 week
-  Hardware Connection and Code Implementation – 3 weeks
-  Connecting to a Third party website – 1 week
-  Studying on Extra Features – 1 week
-  Testing – 1 week
+*   Studying Different Components- 1 week
+*   Purchasing Required Component – 1 week
+*   Testing the Components – 1 week
+*   Hardware Connection and Code Implementation – 3 weeks
+*   Connecting to a Third party website – 1 week
+*   Studying on Extra Features – 1 week
+*   Testing – 1 week
 * Programming Language – C++ will be used
   Software Requirement: Arduino IDE, Thing view Free App
   Tools –
@@ -32,10 +32,10 @@ Actions
 =======
 
 Action--Allocated team member(s)--deadline
-*Meeting Agenda--FR--14/02/2020
-*SRS--FR,SS--17/02/2020
-*UCD--FR,AS--28/03/2020
-*Studying Different Components--FR, SS, AS--05/03/2020
-*Purchasing Required Components--AS--12/03/2020
-*Testing The Components--FR--19/03/2020
+* Meeting Agenda--FR--14/02/2020
+* SRS--FR,SS--17/02/2020
+* UCD--FR,AS--28/03/2020
+* Studying Different Components--FR, SS, AS--05/03/2020
+* Purchasing Required Components--AS--12/03/2020
+* Testing The Components--FR--19/03/2020
 
